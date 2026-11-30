@@ -27,6 +27,17 @@
     <div class="ri-row"><b>Kontak</b><span>{CONFIG.kontak}</span></div>
     <div class="ri-row"><b>Versi</b><span>{CONFIG.versiFormulir}</span></div>
   </div>
+  <p class="about">
+    Penelitian ini bersifat evaluatif: membandingkan hal-hal yang sudah berjalan di fasilitas
+    dengan acuan internasional terbaru, bukan memberi koreksi kepada fasilitas mana pun.
+    Rencana awal penelitian adalah pengujian dengan phantom CBCT untuk memvalidasi protokol
+    QA/QC, tetapi phantom tidak tersedia baik di institusi peneliti maupun di rumah sakit
+    lokasi penelitian. Karena belum ada regulasi nasional yang mengatur QA/QC CBCT, informasi
+    yang belum terjawab pada wawancara dilengkapi melalui kuesioner ini, yang diisi oleh
+    responden wawancara yang sama. Hasilnya menjadi bahan rekomendasi agar setiap fasilitas
+    menyusun prosedur QA/QC CBCT-nya sendiri, sesuai kondisi alat dan ketentuan keselamatan
+    radiasi yang berlaku.
+  </p>
 </div>
 
 <div class="card" style="margin-top:14px">
